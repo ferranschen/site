@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="cache-control" content="no-cache" />
+  <meta http-equiv="expires" content="0" />
+  <meta http-equiv="pragma" content="no-cache" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta name="description"
+    content="MUSE: An Interactive Meta-Agent for Understanding and Steering LLM-powered Data Science Systems - Project Page">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <script src="../tailwind.js?v=1.0"></script>
+  <title>MUSE - Project Page</title>
+</head>
+
+<body class="text-slate-600 bg-white text-base leading-relaxed font-['Lato'] font-light">
+  <!-- Navigation Bar -->
+  <nav class="border-b border-gray-200 bg-white sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16">
+        <div class="flex-shrink-0 flex items-center">
+          <a href="../index.html" class="text-xl font-normal"><i class="fa-solid fa-arrow-left text-sm mr-2"></i>Back to
+            Home</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <!-- Hero Section -->
+    <div class="text-center mb-16">
+      <h1 class="text-4xl font-bold mb-4">MUSE: An Interactive Meta-Agent for Understanding and Steering LLM-powered
+        Data Science Systems</h1>
+      <p class="text-xl mb-6">UIST 2026, November 2 - 5, Detroit, MI, USA</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="../MUSE.pdf"
+          class="bg-slate-500 text-white px-2 py-1 rounded-md hover:bg-slate-700 transition-colors">
+          <i class="fa-solid fa-file-pdf mr-2"></i>Paper
+        </a>
+        <a href="https://dl.acm.org/doi/10.1145/3830398.3830529"
+          class="bg-slate-500 text-white px-2 py-1 rounded-md hover:bg-slate-700 transition-colors">
+          <i class="fa-solid fa-up-right-from-square mr-2"></i>ACM
+        </a>
+        <a href="https://arxiv.org/abs/2608.16181"
+          class="bg-slate-500 text-white px-2 py-1 rounded-md hover:bg-slate-700 transition-colors">
+          <img src="../arxiv.svg" alt="" class="w-4 h-4 inline-block mr-2">arXiv
+        </a>
+        <a href="https://github.com/ferranschen/MUSE"
+          class="bg-slate-500 text-white px-2 py-1 rounded-md hover:bg-slate-700 transition-colors">
+          <i class="fa-brands fa-github mr-2"></i>Code
+        </a>
+      </div>
+    </div>
+
+    <!-- Authors Section -->
+    <div class="text-center mb-16">
+      <div class="flex flex-wrap justify-center gap-8">
+        <div class="text-center">
+          <p class="font-semibold">Wei-Hao Chen</p>
+          <p class="text-sm">Purdue University</p>
+        </div>
+        <div class="text-center">
+          <p class="font-semibold">Weixi Tong</p>
+          <p class="text-sm">Purdue University</p>
+        </div>
+        <div class="text-center">
+          <p class="font-semibold">Yuan Tian</p>
+          <p class="text-sm">Purdue University</p>
+        </div>
+        <div class="text-center">
+          <p class="font-semibold">Chenglong Wang</p>
+          <p class="text-sm">Microsoft Research</p>
+        </div>
+        <div class="text-center">
+          <p class="font-semibold">Tianyi Zhang</p>
+          <p class="text-sm">Purdue University</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Abstract Section -->
+    <section class="mb-16">
+      <h2 class="text-2xl font-bold mb-4">Abstract</h2>
+      <p class="text-lg leading-relaxed">
+        Recent advances in large language models have enabled a new class of agentic data science systems that allow
+        users to complete complex data science workflows through natural language. Although these systems can
+        significantly reduce manual effort, it remains difficult to diagnose their behavior and steer the reasoning
+        process when failures or unexpected outputs occur. We present MUSE, an interactive meta-agent that enhances user
+        understanding and control of agentic data science systems by (1) dynamically restructuring low-level execution
+        traces into multiple semantic levels that support navigation from high-level overviews to low-level
+        implementation details; (2) enabling users to reference specific workflow steps in context to ask grounded
+        questions, provide feedback, and revise problematic steps without manually locating relevant execution history;
+        and (3) supporting mixed-initiative steering by surfacing suspicious steps for inspection, scaffolding the
+        repair process, and translating user repair intent into contextualized instructions for the underlying agent. In
+        a between-subjects study (<em>n</em> = 15), MUSE improved task efficiency and increased users' confidence in
+        understanding and steering agentic data science workflows.
+      </p>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="mb-16">
+      <h2 class="text-2xl font-bold mb-4">Overview</h2>
+      <img src="./muse_teaser.png" width="2370" height="990"
+        alt="MUSE sits between a data science agent and the user. It summarizes, monitors, verifies, and steers the agent, and shows its work as structured logs."
+        class="w-full h-auto rounded-lg shadow-lg mb-8">
+      <p class="text-lg leading-relaxed">
+        MUSE works alongside a data science agent. It turns the agent's raw logs into structured steps with multiple
+        semantic levels, and watches for suspicious behavior while the agent runs. Users can adjust the level of detail,
+        check warnings, choose what to verify, and send feedback on a specific step.
+      </p>
+    </section>
+
+    <!-- Interface Section -->
+    <section class="mb-16">
+      <h2 class="text-2xl font-bold mb-4">User Interface</h2>
+      <img src="./muse_ui.png" width="2400" height="1350"
+        alt="Screenshot of MUSE. On the left, a file editor shows the final report. On the right, cards for workflow steps 4 to 7, each with a summary and a semantic-level slider, and a chat box at the bottom."
+        class="w-full h-auto rounded-lg shadow-lg mb-8">
+      <p class="text-lg leading-relaxed">
+        Users can adjust semantic levels from L1 to L5 to move between short summaries and detailed execution traces
+        (<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-sky-100 text-sky-800 font-medium">A</span>). MUSE places warnings on workflow steps that may be problematic (<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-sky-100 text-sky-800 font-medium">B</span>). Users can drag a step into the chat box (<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-sky-100 text-sky-800 font-medium">C</span>) and ask follow-up
+        questions about it without restating what happened (<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-sky-100 text-sky-800 font-medium">D</span>). They can also highlight an
+        output, such as a metric, to verify it in place (<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-sky-100 text-sky-800 font-medium">E</span>).
+      </p>
+    </section>
+
+    <!-- Repair and Verification Section -->
+    <section class="mb-16">
+      <h2 class="text-2xl font-bold mb-4">Repair and Verification</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div>
+          <h3 class="text-xl font-bold mb-2">Revise a flagged step</h3>
+          <p class="text-lg leading-relaxed mb-6">
+            Users can open a warning (<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-sky-100 text-sky-800 font-medium">1</span>), see why it appeared and which files are involved
+            (<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-sky-100 text-sky-800 font-medium">2</span>), and choose how to fix the step (<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-sky-100 text-sky-800 font-medium">3</span>). MUSE passes the
+            request to the agent together with the relevant context.
+          </p>
+          <img src="./muse_warning.png" width="1200" height="2134" loading="lazy"
+            alt="A warning about aggressive data removal in the feature engineering step, its explanation, and three suggested revisions."
+            class="w-full max-w-sm mx-auto h-auto">
+        </div>
+        <div>
+          <h3 class="text-xl font-bold mb-2">Verify a result</h3>
+          <p class="text-lg leading-relaxed mb-6">
+            MUSE suggests concrete checks for the selected output (<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-sky-100 text-sky-800 font-medium">1</span>). It then writes and runs
+            a verification script, without changing the pipeline's own outputs, and reports what it found (<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-sky-100 text-sky-800 font-medium">2</span>).
+          </p>
+          <img src="./muse_verify.png" width="1200" height="1600" loading="lazy"
+            alt="MUSE offers three ways to verify a reported metric, then reports that the recomputed values match."
+            class="w-full max-w-sm mx-auto h-auto">
+        </div>
+      </div>
+    </section>
+
+    <!-- User Study Section -->
+    <section class="mb-16">
+      <h2 class="text-2xl font-bold mb-4">User Study</h2>
+      <p class="text-lg leading-relaxed">
+        We compared MUSE with raw logs and with a baseline inspired by DiLLS, with 15 participants completing two data
+        science tasks each. Participants using MUSE took 17 minutes per task on average, 35% less than with raw logs
+        and 9% less than with the DiLLS baseline; only the difference from raw logs was statistically significant. They
+        succeeded on 90% of tasks, compared with 50% for raw logs and 90% for the DiLLS baseline. They also fixed more
+        of the warnings that were raised, 2.8 on average compared with 0.8 for the DiLLS baseline.
+      </p>
+    </section>
+
+    <!-- Citation Section -->
+    <section class="mb-16">
+      <h2 class="text-2xl font-bold mb-4">Citation</h2>
+      <div class="bg-gray-50 p-4 rounded-lg relative">
+        <button id="copyButton" onclick="copyToClipboard()" aria-label="Copy citation"
+          class="absolute top-2 right-2 bg-slate-500 text-white px-2 py-1 rounded-md hover:bg-slate-700 transition-colors flex items-center">
+          <i class="fa-regular fa-copy mr-1"></i>
+        </button>
+        <pre id="citationText" class="text-sm overflow-x-auto pt-8 sm:pt-0">@inproceedings{chen2026muse,
+    title={{MUSE}: An Interactive Meta-Agent for Understanding and Steering {LLM}-powered Data Science Systems},
+    author={Chen, Wei-Hao and Tong, Weixi and Tian, Yuan and Wang, Chenglong and Zhang, Tianyi},
+    booktitle={Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST '26)},
+    year={2026},
+    location={Detroit, MI, USA},
+    publisher={Association for Computing Machinery},
+    address={New York, NY, USA},
+    doi={10.1145/3830398.3830529},
+    url={https://doi.org/10.1145/3830398.3830529}
+}</pre>
+      </div>
+    </section>
+
+    <script>
+      function copyToClipboard() {
+        const citation = document.getElementById('citationText').textContent;
+        navigator.clipboard.writeText(citation).then(() => {
+          const button = document.getElementById('copyButton');
+          const originalText = button.innerHTML;
+          button.innerHTML = '<i class="fa-solid fa-check mr-1"></i>Copied!';
+          setTimeout(() => {
+            button.innerHTML = originalText;
+          }, 2000);
+        });
+      }
+    </script>
+  </div>
+</body>
+
+</html>
