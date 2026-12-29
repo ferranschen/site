@@ -85,7 +85,6 @@
         <!-- About Section -->
         <section id="about" class="mb-12 animate-on-scroll">
           <div class="flex items-center gap-4">
-            <div class="w-2 h-8 bg-sky-600"></div>
             <h1 class="text-3xl font-bold dark:text-slate-100 leading-tight">About</h1>
           </div>
           <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mt-4">
@@ -99,7 +98,7 @@
                 Hello, my name is <span class="name-underline">Wei-Hao Chen</span>. I am a Ph.D. candidate in
                 the Department of Computer Science at Purdue
                 University and a member of the Human-Centered Software Systems Lab under the guidance of Professor <a
-                  href="https://tianyi-zhang.github.io/" class="text-blue-500 hover:text-blue-700 dark:text-sky-400 dark:hover:text-sky-300">Tianyi Zhang</a>.
+                  href="https://tianyi-zhang.github.io/" class="text-blue-500 hover:text-blue-700 dark:text-sky-400 dark:hover:text-sky-300">Tianyi&nbsp;Zhang</a>.
               </p>
               <p class="text-gray-700 dark:text-slate-300 leading-relaxed">
                 My research focuses on
@@ -136,7 +135,6 @@
         <!-- News Section -->
         <section id="news" class="mb-12 animate-on-scroll">
           <div class="flex items-center gap-4">
-            <div class="w-2 h-8 bg-emerald-500"></div>
             <h2 class="text-3xl font-bold dark:text-slate-100 leading-tight">News</h2>
           </div>
           <hr class="my-8 border-t border-gray-200 dark:border-slate-700">
@@ -200,12 +198,12 @@
               <div class="flex-1">I join Purdue University 🚂 as an PhD student in Computer Science.</div>
             </div>
           </div>
+          <button type="button" id="newsToggle" aria-expanded="false" aria-controls="newsContent" hidden>Show more</button>
         </section>
 
         <!-- Publications Section -->
         <section id="publication" class="mb-12 animate-on-scroll">
           <div class="flex items-center gap-4">
-            <div class="w-2 h-8 bg-amber-500"></div>
             <h2 class="text-3xl font-bold dark:text-slate-100 leading-tight">Publications</h2>
           </div>
           <hr class="my-8 border-t border-gray-200 dark:border-slate-700">
@@ -215,7 +213,7 @@
                 <h3 class="text-lg font-bold mb-1 dark:text-slate-100 leading-snug">MUSE: An Interactive Meta-Agent for Understanding and Steering
                   LLM-powered Data Science Systems</h3>
                 <p class="text-sm mb-2"><strong>Wei-Hao Chen</strong>, Weixi Tong, Yuan Tian, Chenglong Wang,
-                  Tianyi Zhang</p>
+                  Tianyi&nbsp;Zhang</p>
                 <p class="text-sm italic inline-block mr-2">ACM Symposium on User Interface Software and Technology
                   (UIST), 2026</p>
                 <div class="flex flex-col gap-2 mt-2">
@@ -250,7 +248,7 @@
                 <h3 class="text-lg font-bold mb-1 dark:text-slate-100 leading-snug">Towards Understanding Fine-Grained Programming Mistakes and Fixing
                   Patterns in Data Science</h3>
                 <p class="text-sm mb-2"><strong>Wei-Hao Chen</strong>, Jia Lin Cheoh, Manthan Keim, Sabine Brunswicker,
-                  Tianyi Zhang</p>
+                  Tianyi&nbsp;Zhang</p>
                 <p class="text-sm italic inline-block mr-2">Proceedings of the 33rd ACM Conference on the Foundations of
                   Software Engineering (FSE), 2025</p>
                 <div class="flex flex-col gap-2 mt-2">
@@ -280,7 +278,7 @@
               <div>
                 <h3 class="text-lg font-bold mb-1 dark:text-slate-100 leading-snug">Dango: A Mixed-Initiative Data Wrangling System using Large
                   Language Model</h3>
-                <p class="text-sm mb-2"><strong>Wei-Hao Chen</strong>, Weixi Tong, Amanda Case, Tianyi Zhang.</p>
+                <p class="text-sm mb-2"><strong>Wei-Hao Chen</strong>, Weixi Tong, Amanda Case, Tianyi&nbsp;Zhang.</p>
                 <p class="text-sm italic mb-2">ACM Conference on Human Factors in Computing Systems (CHI), 2025</p>
                 <div class="flex flex-col gap-2">
                   <div class="flex space-x-2">
@@ -314,7 +312,7 @@
                 <h3 class="text-lg font-bold mb-1 dark:text-slate-100 leading-snug">MIWA: Mixed-Initiative Web Automation for Better User Control and
                   Confidence</h3>
                 <p class="text-sm mb-2"><strong>Wei-Hao Chen</strong>, Xiaoyu Liu, Jiacheng Zhang, Ian Iong Lam,
-                  Zhicheng Huang, Rui Dong, Xinyu Wang, Tianyi Zhang</p>
+                  Zhicheng Huang, Rui Dong, Xinyu Wang, Tianyi&nbsp;Zhang</p>
                 <p class="text-sm italic inline-block mr-2">ACM Symposium on User Interface Software and Technology
                   (UIST), 2023</p>
                 <div class="flex flex-col gap-2 mt-2">
@@ -391,7 +389,7 @@
   </main>
 
   <!-- Footer -->
-  <footer class="mt-16 py-8 px-4 text-center">
+  <footer class="py-8 px-4 text-center">
     <svg class="mx-auto text-sky-600 dark:text-sky-400" width="72" height="8" viewBox="0 0 72 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 4q8.5-5 17 0t17 0 17 0 17 0"/></svg>
     <p class="mt-4 text-sm text-slate-500 dark:text-slate-400">&copy; 2027 Wei-Hao Chen</p>
   </footer>
@@ -408,6 +406,21 @@
     function toggleTheme() {
       const isDark = document.documentElement.classList.toggle('dark');
       localStorage.theme = isDark ? 'dark' : 'light';
+    }
+
+    // News: show the latest five, reveal the rest on demand
+    const NEWS_VISIBLE = 5;
+    const newsToggle = document.getElementById('newsToggle');
+    const olderNews = Array.from(document.getElementById('newsContent').children).slice(NEWS_VISIBLE);
+    function setNewsExpanded(expanded) {
+      olderNews.forEach(el => { el.style.display = expanded ? '' : 'none'; });
+      newsToggle.textContent = expanded ? 'Show less' : 'Show more';
+      newsToggle.setAttribute('aria-expanded', expanded);
+    }
+    if (olderNews.length) {
+      newsToggle.hidden = false;
+      setNewsExpanded(false);
+      newsToggle.addEventListener('click', () => setNewsExpanded(newsToggle.getAttribute('aria-expanded') !== 'true'));
     }
 
     // Magic words — typewriter effect
@@ -479,7 +492,47 @@
   <style>
     /* Single centered column, shared by the nav and the page */
     .page-column {
-      max-width: 920px;
+      max-width: 800px;
+    }
+
+    /* Near-black text in light mode */
+    html:not(.dark) body,
+    html:not(.dark) #about p.leading-relaxed,
+    html:not(.dark) .name-underline {
+      color: #111827;
+    }
+
+    /* Tighter gaps between sections */
+    main section[id] {
+      margin-bottom: 24px;
+    }
+
+    main section[id] > hr {
+      margin: 12px 0 16px;
+    }
+
+    #newsContent,
+    #publicationContent {
+      margin-top: 0;
+    }
+
+    #newsToggle {
+      padding: 4px 0;
+      font-size: 14px;
+      color: #0369a1;
+      cursor: pointer;
+    }
+
+    #newsToggle:hover {
+      text-decoration: underline;
+    }
+
+    .dark #newsToggle {
+      color: #38bdf8;
+    }
+
+    nav .space-x-8 > * + * {
+      margin-left: 20px !important;
     }
 
     main section[id] {
@@ -492,7 +545,16 @@
       font-size: 16px;
       line-height: 24px;
       font-weight: 300;
-      color: #1e293b;
+      color: #111827;
+    }
+
+    #newsContent > div > div:first-child {
+      font-weight: 400;
+      color: #4b5563;
+    }
+
+    .dark #newsContent > div > div:first-child {
+      color: #94a3b8;
     }
 
     .dark #newsContent > div {
@@ -525,7 +587,7 @@
       font-size: 16px;
       line-height: 24px;
       font-weight: 300;
-      color: #1e293b;
+      color: #111827;
     }
 
     .dark #publicationContent .publication {
