@@ -37,7 +37,7 @@
   </a>
   <!-- Navigation Bar -->
   <nav class="border-b border-gray-200 dark:border-slate-700 bg-[#fafaf8] dark:bg-slate-900 sticky top-0 z-50" aria-label="Main navigation">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="page-column mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between h-16">
         <div class="flex-shrink-0 flex items-center">
           <a href="#" class="text-xl font-normal dark:text-slate-100"><strong>Wei-Hao</strong> Chen</a>
@@ -60,6 +60,7 @@
         <!-- Desktop menu -->
         <div class="hidden md:flex space-x-8 items-center">
           <a href="#about" class="inline-flex items-center px-1 pt-1 text-sm hover:text-sky-600 dark:hover:text-sky-400 font-['JetBrains_Mono'] cursor-pointer">about</a>
+          <a href="#news" class="inline-flex items-center px-1 pt-1 text-sm hover:text-sky-600 dark:hover:text-sky-400 font-['JetBrains_Mono'] cursor-pointer">news</a>
           <a href="#publication"
             class="inline-flex items-center px-1 pt-1 text-sm hover:text-sky-600 dark:hover:text-sky-400 font-['JetBrains_Mono'] cursor-pointer">publications</a>
           <button onclick="toggleTheme()" aria-label="Toggle dark mode"
@@ -74,14 +75,13 @@
     <div id="mobileMenu" class="hidden md:hidden">
       <div class="px-2 pt-2 pb-3 space-y-1">
         <a href="#about" class="block px-3 py-2 text-sm hover:text-sky-600 dark:hover:text-sky-400 font-['JetBrains_Mono'] cursor-pointer">about</a>
+        <a href="#news" class="block px-3 py-2 text-sm hover:text-sky-600 dark:hover:text-sky-400 font-['JetBrains_Mono'] cursor-pointer">news</a>
         <a href="#publication" class="block px-3 py-2 text-sm hover:text-sky-600 dark:hover:text-sky-400 font-['JetBrains_Mono'] cursor-pointer">publications</a>
       </div>
     </div>
   </nav>
 
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-      <div class="lg:col-span-2">
+  <main class="page-column mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <!-- About Section -->
         <section id="about" class="mb-12 animate-on-scroll">
           <div class="flex items-center gap-4">
@@ -132,6 +132,75 @@
           </div>
         </section>
 
+
+        <!-- News Section -->
+        <section id="news" class="mb-12 animate-on-scroll">
+          <div class="flex items-center gap-4">
+            <div class="w-2 h-8 bg-emerald-500"></div>
+            <h2 class="text-3xl font-bold dark:text-slate-100 leading-tight">News</h2>
+          </div>
+          <hr class="my-8 border-t border-gray-200 dark:border-slate-700">
+          <div id="newsContent" class="mt-4">
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Dec 2026</div>
+              <div class="flex-1">I successfully passed my Ph.D. final defense 🎓!</div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Aug 2026</div>
+              <div class="flex-1">My paper - <a href="https://arxiv.org/abs/2608.16181" class="text-sky-600 dark:text-sky-400 hover:underline cursor-pointer">MUSE: An Interactive Meta-Agent for Understanding and Steering
+                LLM-powered Data Science Systems</a> is accepted by UIST 2026 🎉. See you in Detroit 🇺🇸!</div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Apr 2026</div>
+              <div class="flex-1">I am going to Google as a SWE PhD summer intern. See you in California 🌴!</div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Apr 2025</div>
+              <div class="flex-1">My paper - <a href="fse2025/fse2025.html" class="text-sky-600 dark:text-sky-400 hover:underline cursor-pointer">Towards Understanding Fine-Grained Programming Mistakes and Fixing
+                Patterns in Data Science</a> is accepted by FSE 2025 🎉. See you in Trondheim 🇳🇴!</div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Jan 2025</div>
+              <div class="flex-1">My paper - <a href="dango/dango.html" class="text-sky-600 dark:text-sky-400 hover:underline cursor-pointer">Dango: A Mixed-Initiative Data Wrangling System using Large
+                Language Model</a> is accepted by CHI 2025 🎉. See you in Yokohama 🌸!</div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Jan 2025</div>
+              <div class="flex-1">I am Graduate TA for CS 373: Data Mining at Purdue University.</div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Mar 2024</div>
+              <div class="flex-1">I have been selected as the recipient of a Summer Research Grant (5,000 USD).
+                Thanks to the Purdue Computer Science Department! 🎉</div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Sep 2023</div>
+              <div class="flex-1">I am Graduate TA for CS 240: Programming in C at Purdue University.</div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Jul 2023</div>
+              <div class="flex-1">Our paper - <a href="miwa/miwa.html" class="text-sky-600 dark:text-sky-400 hover:underline cursor-pointer">MIWA: Mixed-Initiative Web Automation for Better User Control and
+                Confidence</a> is accepted by UIST 2023 🎉.</div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">May 2022</div>
+              <div class="flex-1">I start my internship at Intel Corporation!</div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Jan 2022</div>
+              <div class="flex-1">I am Graduate TA for CS 180: Problem Solving And Object-Oriented Programming.
+              </div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Sep 2021</div>
+              <div class="flex-1">I am Graduate TA for CS 240: Programming in C at Purdue University.</div>
+            </div>
+            <div class="flex items-start">
+              <div class="text-gray-500 dark:text-slate-400 w-24 flex-shrink-0">Sep 2021</div>
+              <div class="flex-1">I join Purdue University 🚂 as an PhD student in Computer Science.</div>
+            </div>
+          </div>
+        </section>
 
         <!-- Publications Section -->
         <section id="publication" class="mb-12 animate-on-scroll">
@@ -319,79 +388,6 @@
             </div>
           </div>
         </section>
-      </div>
-
-      <!-- News Section -->
-      <div class="lg:col-span-1">
-        <section id="news" class="sticky top-24 animate-on-scroll">
-          <div class="flex items-center gap-4">
-            <div class="w-2 h-8 bg-emerald-500"></div>
-            <h2 class="text-3xl font-bold dark:text-slate-100 leading-tight">News</h2>
-          </div>
-          <hr class="my-8 border-t border-gray-200 dark:border-slate-700">
-          <div class="space-y-4 mt-4">
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Dec 2026</div>
-              <div class="flex-1 text-sm">I successfully passed my Ph.D. final defense 🎓!</div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Aug 2026</div>
-              <div class="flex-1 text-sm">My paper - <a href="https://arxiv.org/abs/2608.16181" class="text-sky-600 dark:text-sky-400 hover:underline cursor-pointer">MUSE: An Interactive Meta-Agent for Understanding and Steering
-                LLM-powered Data Science Systems</a> is accepted by UIST 2026 🎉. See you in Detroit 🇺🇸!</div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Apr 2026</div>
-              <div class="flex-1 text-sm">I am going to Google as a SWE PhD summer intern. See you in California 🌴!</div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Apr 2025</div>
-              <div class="flex-1 text-sm">My paper - <a href="fse2025/fse2025.html" class="text-sky-600 dark:text-sky-400 hover:underline cursor-pointer">Towards Understanding Fine-Grained Programming Mistakes and Fixing
-                Patterns in Data Science</a> is accepted by FSE 2025 🎉. See you in Trondheim 🇳🇴!</div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Jan 2025</div>
-              <div class="flex-1 text-sm">My paper - <a href="dango/dango.html" class="text-sky-600 dark:text-sky-400 hover:underline cursor-pointer">Dango: A Mixed-Initiative Data Wrangling System using Large
-                Language Model</a> is accepted by CHI 2025 🎉. See you in Yokohama 🌸!</div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Jan 2025</div>
-              <div class="flex-1 text-sm">I am Graduate TA for CS 373: Data Mining at Purdue University.</div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Mar 2024</div>
-              <div class="flex-1 text-sm">I have been selected as the recipient of a Summer Research Grant (5,000 USD).
-                Thanks to the Purdue Computer Science Department! 🎉</div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Sep 2023</div>
-              <div class="flex-1 text-sm">I am Graduate TA for CS 240: Programming in C at Purdue University.</div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Jul 2023</div>
-              <div class="flex-1 text-sm">Our paper - <a href="miwa/miwa.html" class="text-sky-600 dark:text-sky-400 hover:underline cursor-pointer">MIWA: Mixed-Initiative Web Automation for Better User Control and
-                Confidence</a> is accepted by UIST 2023 🎉.</div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">May 2022</div>
-              <div class="flex-1 text-sm">I start my internship at Intel Corporation!</div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Jan 2022</div>
-              <div class="flex-1 text-sm">I am Graduate TA for CS 180: Problem Solving And Object-Oriented Programming.
-              </div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Sep 2021</div>
-              <div class="flex-1 text-sm">I am Graduate TA for CS 240: Programming in C at Purdue University.</div>
-            </div>
-            <div class="flex items-start">
-              <div class="text-sm font-medium text-gray-500 dark:text-slate-500 w-24 flex-shrink-0">Sep 2021</div>
-              <div class="flex-1 text-sm">I join Purdue University 🚂 as an PhD student in Computer Science.</div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </div>
   </main>
 
   <!-- Footer -->
@@ -481,6 +477,28 @@
 
   <!-- Add this CSS to your existing styles -->
   <style>
+    /* Single centered column, shared by the nav and the page */
+    .page-column {
+      max-width: 920px;
+    }
+
+    main section[id] {
+      scroll-margin-top: 88px;
+    }
+
+    /* News: same text style as the publications list */
+    #newsContent > div {
+      padding-bottom: 8px;
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 300;
+      color: #1e293b;
+    }
+
+    .dark #newsContent > div {
+      color: #e2e8f0;
+    }
+
     /* Contact icons under the photo */
     .contact-icons {
       display: flex;
