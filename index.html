@@ -502,6 +502,13 @@
       color: #111827;
     }
 
+    /* Section titles: the only bold text in the page body */
+    main section[id] h1,
+    main section[id] h2 {
+      font-size: 24px;
+      line-height: 32px;
+    }
+
     /* Tighter gaps between sections */
     main section[id] {
       margin-bottom: 24px;
@@ -598,6 +605,9 @@
       margin: 0;
       font-size: 16px;
       line-height: 24px;
+      font-weight: 400;
+      /* Google's Lato has no 500 weight; a hairline stroke gets a medium look */
+      -webkit-text-stroke: 0.35px currentColor;
     }
 
     #publicationContent .publication p {
@@ -609,7 +619,7 @@
     }
 
     #publicationContent .publication strong {
-      font-weight: 700;
+      font-weight: 400;
     }
 
     /* Links row: plain links, flush with the title, evenly spaced */
